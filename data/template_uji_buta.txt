@@ -1,0 +1,3 @@
+*judul batch boleh ditulis di baris pertama (baris tanpa nomor dilewati)*
+1. namapembeli(putih)m✅
+2. namapembeli(hitam)xl☑️dp100 -35k

@@ -1,0 +1,9 @@
+.env
+hasil*
+run*_debug.txt
+run*_hasil.txt
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+data/peta_samaran*.csv

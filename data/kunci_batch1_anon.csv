@@ -1,0 +1,16 @@
+no,nama,warna,ukuran,lengan,harga,dibayar,sisa,status,salah_catat
+1,pembeli_01,putih,M,pendek,135000,135000,0,lunas,0
+2,pembeli_02,putih,M,pendek,135000,135000,0,lunas,0
+3,pembeli_03,hitam,M,pendek,135000,135000,0,lunas,0
+4,pembeli_04,hitam,XXXL,pendek,145000,110000,35000,dp,1
+5,pembeli_05,putih,S,pendek,135000,135000,0,lunas,0
+6,pembeli_06,putih,M,pendek,135000,120000,15000,dp,0
+7,pembeli_07,putih,L,pendek,135000,135000,0,lunas,0
+8,pembeli_08,putih,M,pendek,135000,135000,0,lunas,0
+9,pembeli_09,putih,M,panjang,150000,70000,80000,dp,1
+10,pembeli_04,putih,XXXL,pendek,145000,110000,35000,dp,1
+11,pembeli_10,putih,S,pendek,135000,135000,0,lunas,0
+12,pembeli_11,putih,L,pendek,135000,0,135000,belum,0
+13,pembeli_12,putih,M,pendek,135000,100000,35000,dp,1
+14,pembeli_13,putih,XL,panjang,150000,150000,0,lunas,0
+15,pembeli_14,putih,M,pendek,135000,135000,0,lunas,0

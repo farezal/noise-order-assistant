@@ -1,0 +1,16 @@
+no,nama,warna,ukuran,lengan,harga,dibayar,sisa,status,salah_catat
+1,iqbal,putih,M,pendek,135000,135000,0,lunas,0
+2,zaki,putih,M,pendek,135000,135000,0,lunas,0
+3,katak,hitam,M,pendek,135000,135000,0,lunas,0
+4,omel,hitam,XXXL,pendek,145000,110000,35000,dp,1
+5,ray,putih,S,pendek,135000,135000,0,lunas,0
+6,gilang,putih,M,pendek,135000,120000,15000,dp,0
+7,indra,putih,L,pendek,135000,135000,0,lunas,0
+8,hanan,putih,M,pendek,135000,135000,0,lunas,0
+9,erda,putih,M,panjang,150000,70000,80000,dp,1
+10,omel,putih,XXXL,pendek,145000,110000,35000,dp,1
+11,faiz,putih,S,pendek,135000,135000,0,lunas,0
+12,mmt,putih,L,pendek,135000,0,135000,belum,0
+13,iruz,putih,M,pendek,135000,100000,35000,dp,1
+14,yordi,putih,XL,panjang,150000,150000,0,lunas,0
+15,tretan,putih,M,pendek,135000,135000,0,lunas,0
