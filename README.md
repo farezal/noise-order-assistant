@@ -166,3 +166,5 @@ Rekap asli berisi nama panggilan pembeli. Untuk contoh dan demo dipakai versi te
 (`data/*_anon.*`, dibuat dengan `samarkan.py`). Sebelum repo dipublikasikan: hapus file berisi
 nama asli **dari seluruh riwayat git** (atau mulai repo publik baru hanya dengan data tersamar),
 dan pastikan pemilik Noise* mengizinkan. Nomor HP dan alamat pembeli tidak pernah disimpan.
+
+
